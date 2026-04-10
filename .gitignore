@@ -1,0 +1,14 @@
+# SSH keys and secrets
+*.key
+*.pem
+.env
+.env.*
+
+# OS files
+.DS_Store
+
+# Dependencies
+node_modules/
+
+# Tool metadata
+.claude/

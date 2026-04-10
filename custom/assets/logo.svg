@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#8B6914"/>
+  <!-- Serif "N" as path — elegant proportions -->
+  <g fill="#FFFDF7">
+    <!-- Left vertical stroke -->
+    <rect x="112" y="100" width="52" height="312" />
+    <!-- Left serif top -->
+    <rect x="92" y="100" width="92" height="18" />
+    <!-- Left serif bottom -->
+    <rect x="92" y="394" width="92" height="18" />
+    <!-- Right vertical stroke -->
+    <rect x="348" y="100" width="52" height="312" />
+    <!-- Right serif top -->
+    <rect x="328" y="100" width="92" height="18" />
+    <!-- Right serif bottom -->
+    <rect x="328" y="394" width="92" height="18" />
+    <!-- Diagonal stroke -->
+    <polygon points="112,118 164,118 400,394 348,394" />
+  </g>
+</svg>

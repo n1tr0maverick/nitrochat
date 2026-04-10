@@ -1,0 +1,464 @@
+/* NitroChat Custom Theme — Serif + Beige/Dark */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+/* Force serif fonts globally */
+:root,
+body,
+* {
+  font-family: 'Lora', 'Playfair Display', Georgia, 'Times New Roman', serif !important;
+}
+
+/* Headings get Playfair Display */
+h1, h2, h3, h4, h5, h6,
+[class*="Header"],
+[class*="header"],
+[class*="Title"],
+[class*="title"] {
+  font-family: 'Playfair Display', Georgia, serif !important;
+}
+
+/* Code blocks keep monospace */
+code, pre, kbd, samp,
+[class*="code"],
+[class*="Code"],
+.hljs {
+  font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace !important;
+}
+
+/* ===== Light Mode (Beige) ===== */
+:root {
+  /* MD3 Primary */
+  --md-sys-color-primary: #8B6914;
+  --md-sys-color-on-primary: #FFFDF7;
+  --md-sys-color-primary-container: #E8DCC4;
+  --md-sys-color-on-primary-container: #5C4400;
+
+  /* MD3 Secondary */
+  --md-sys-color-secondary: #6B5D4F;
+  --md-sys-color-on-secondary: #FFFDF7;
+  --md-sys-color-secondary-container: #D4C8B8;
+  --md-sys-color-on-secondary-container: #4A3F33;
+
+  /* MD3 Tertiary */
+  --md-sys-color-tertiary: #7A6542;
+  --md-sys-color-on-tertiary: #FFFDF7;
+  --md-sys-color-tertiary-container: #E0D0B4;
+  --md-sys-color-on-tertiary-container: #5A4828;
+
+  /* MD3 Error */
+  --md-sys-color-error: #BA1A1A;
+  --md-sys-color-on-error: #FFFFFF;
+  --md-sys-color-error-container: #FFDAD6;
+  --md-sys-color-on-error-container: #410002;
+
+  /* MD3 Background & Surface */
+  --md-sys-color-background: #F5F0E8;
+  --md-sys-color-on-background: #2C2416;
+  --md-sys-color-surface: #FFFDF7;
+  --md-sys-color-on-surface: #2C2416;
+  --md-sys-color-surface-variant: #EDE6D8;
+  --md-sys-color-on-surface-variant: #4A4238;
+  --md-sys-color-surface-container-lowest: #FFFDF7;
+  --md-sys-color-surface-container-low: #F5F0E8;
+  --md-sys-color-surface-container: #EDE6D8;
+  --md-sys-color-surface-container-high: #E5DDD0;
+  --md-sys-color-surface-container-highest: #DDD5C8;
+  --md-sys-color-surface-dim: #DDD5C8;
+  --md-sys-color-surface-bright: #FFFDF7;
+
+  /* MD3 Outline */
+  --md-sys-color-outline: #7D7568;
+  --md-sys-color-outline-variant: #CEC5B8;
+
+  /* MD3 Inverse */
+  --md-sys-color-inverse-surface: #2C2416;
+  --md-sys-color-inverse-on-surface: #F5F0E8;
+  --md-sys-color-inverse-primary: #D4A843;
+
+  /* MD3 Misc */
+  --md-sys-color-shadow: #000000;
+  --md-sys-color-scrim: #000000;
+
+  /* Revolt-specific overrides */
+  --background: #F5F0E8;
+  --foreground: #2C2416;
+  --block: #FFFDF7;
+  --message-box: #FFFDF7;
+  --mention: rgba(139, 105, 20, 0.12);
+  --scrollbar-thumb: #CEC5B8;
+  --scrollbar-track: transparent;
+  --hover: rgba(139, 105, 20, 0.08);
+  --secondary-background: #EDE6D8;
+  --secondary-foreground: #4A4238;
+  --tertiary-background: #E5DDD0;
+  --tertiary-foreground: #2C2416;
+  --status-online: #5B8C3E;
+  --status-idle: #D4A843;
+  --status-busy: #BA1A1A;
+  --status-streaming: #8B6914;
+  --accent: #8B6914;
+  --error: #BA1A1A;
+  --success: #5B8C3E;
+  --warning: #D4A843;
+}
+
+/* ===== Dark Mode ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* MD3 Primary */
+    --md-sys-color-primary: #D4A843;
+    --md-sys-color-on-primary: #1A1612;
+    --md-sys-color-primary-container: #5C4400;
+    --md-sys-color-on-primary-container: #E8DCC4;
+
+    /* MD3 Secondary */
+    --md-sys-color-secondary: #A89680;
+    --md-sys-color-on-secondary: #1A1612;
+    --md-sys-color-secondary-container: #4A3F33;
+    --md-sys-color-on-secondary-container: #D4C8B8;
+
+    /* MD3 Tertiary */
+    --md-sys-color-tertiary: #C4A87A;
+    --md-sys-color-on-tertiary: #1A1612;
+    --md-sys-color-tertiary-container: #5A4828;
+    --md-sys-color-on-tertiary-container: #E0D0B4;
+
+    /* MD3 Error */
+    --md-sys-color-error: #FFB4AB;
+    --md-sys-color-on-error: #690005;
+    --md-sys-color-error-container: #93000A;
+    --md-sys-color-on-error-container: #FFDAD6;
+
+    /* MD3 Background & Surface */
+    --md-sys-color-background: #1A1612;
+    --md-sys-color-on-background: #E8E0D4;
+    --md-sys-color-surface: #1A1612;
+    --md-sys-color-on-surface: #E8E0D4;
+    --md-sys-color-surface-variant: #3D352A;
+    --md-sys-color-on-surface-variant: #CEC5B8;
+    --md-sys-color-surface-container-lowest: #120E0A;
+    --md-sys-color-surface-container-low: #1A1612;
+    --md-sys-color-surface-container: #2C2416;
+    --md-sys-color-surface-container-high: #37302A;
+    --md-sys-color-surface-container-highest: #423A32;
+    --md-sys-color-surface-dim: #1A1612;
+    --md-sys-color-surface-bright: #423A32;
+
+    /* MD3 Outline */
+    --md-sys-color-outline: #978F82;
+    --md-sys-color-outline-variant: #4A4238;
+
+    /* MD3 Inverse */
+    --md-sys-color-inverse-surface: #E8E0D4;
+    --md-sys-color-inverse-on-surface: #2C2416;
+    --md-sys-color-inverse-primary: #8B6914;
+
+    /* MD3 Misc */
+    --md-sys-color-shadow: #000000;
+    --md-sys-color-scrim: #000000;
+
+    /* Revolt-specific overrides */
+    --background: #1A1612;
+    --foreground: #E8E0D4;
+    --block: #2C2416;
+    --message-box: #2C2416;
+    --mention: rgba(212, 168, 67, 0.15);
+    --scrollbar-thumb: #4A4238;
+    --scrollbar-track: transparent;
+    --hover: rgba(212, 168, 67, 0.1);
+    --secondary-background: #2C2416;
+    --secondary-foreground: #CEC5B8;
+    --tertiary-background: #37302A;
+    --tertiary-foreground: #E8E0D4;
+    --status-online: #7CB85C;
+    --status-idle: #D4A843;
+    --status-busy: #FFB4AB;
+    --status-streaming: #D4A843;
+    --accent: #D4A843;
+    --error: #FFB4AB;
+    --success: #7CB85C;
+    --warning: #D4A843;
+  }
+}
+
+/* Also handle Revolt's own dark theme class if it uses one */
+[data-theme="dark"],
+.theme-dark,
+html[data-dark-theme="true"] {
+  --md-sys-color-primary: #D4A843;
+  --md-sys-color-on-primary: #1A1612;
+  --md-sys-color-primary-container: #5C4400;
+  --md-sys-color-on-primary-container: #E8DCC4;
+  --md-sys-color-secondary: #A89680;
+  --md-sys-color-on-secondary: #1A1612;
+  --md-sys-color-secondary-container: #4A3F33;
+  --md-sys-color-on-secondary-container: #D4C8B8;
+  --md-sys-color-background: #1A1612;
+  --md-sys-color-on-background: #E8E0D4;
+  --md-sys-color-surface: #1A1612;
+  --md-sys-color-on-surface: #E8E0D4;
+  --md-sys-color-surface-variant: #3D352A;
+  --md-sys-color-on-surface-variant: #CEC5B8;
+  --md-sys-color-surface-container-lowest: #120E0A;
+  --md-sys-color-surface-container-low: #1A1612;
+  --md-sys-color-surface-container: #2C2416;
+  --md-sys-color-surface-container-high: #37302A;
+  --md-sys-color-surface-container-highest: #423A32;
+  --md-sys-color-outline: #978F82;
+  --md-sys-color-outline-variant: #4A4238;
+  --md-sys-color-inverse-surface: #E8E0D4;
+  --md-sys-color-inverse-on-surface: #2C2416;
+  --md-sys-color-inverse-primary: #8B6914;
+  --background: #1A1612;
+  --foreground: #E8E0D4;
+  --block: #2C2416;
+  --message-box: #2C2416;
+  --mention: rgba(212, 168, 67, 0.15);
+  --scrollbar-thumb: #4A4238;
+  --scrollbar-track: transparent;
+  --hover: rgba(212, 168, 67, 0.1);
+  --secondary-background: #2C2416;
+  --secondary-foreground: #CEC5B8;
+  --tertiary-background: #37302A;
+  --tertiary-foreground: #E8E0D4;
+  --accent: #D4A843;
+  --error: #FFB4AB;
+  --success: #7CB85C;
+  --warning: #D4A843;
+}
+
+/* Ensure body background matches */
+body {
+  background-color: var(--md-sys-color-background, var(--background, #F5F0E8)) !important;
+  color: var(--md-sys-color-on-background, var(--foreground, #2C2416)) !important;
+}
+
+/* Override the html background attribute from the original */
+html[background] {
+  background: var(--md-sys-color-background, var(--background)) !important;
+}
+
+/* ===== Login / Onboarding Splash Screen ===== */
+
+/* The onboarding/login page full-screen container */
+[class*="onboarding"] {
+  background: linear-gradient(
+    160deg,
+    #F5F0E8 0%,
+    #E8DCC4 30%,
+    #D4C8B8 60%,
+    #C4B8A4 100%
+  ) !important;
+  position: relative;
+}
+
+/* Subtle decorative pattern overlay */
+[class*="onboarding"]::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.04;
+  background-image:
+    radial-gradient(circle at 20% 30%, #8B6914 1px, transparent 1px),
+    radial-gradient(circle at 80% 70%, #8B6914 1px, transparent 1px),
+    radial-gradient(circle at 50% 50%, #8B6914 0.5px, transparent 0.5px);
+  background-size: 60px 60px, 80px 80px, 40px 40px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Elegant gold accent line at the top */
+[class*="onboarding"]::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #8B6914, transparent);
+  z-index: 1;
+}
+
+/* Dark mode login splash */
+@media (prefers-color-scheme: dark) {
+  [class*="onboarding"] {
+    background: linear-gradient(
+      160deg,
+      #1A1612 0%,
+      #2C2416 30%,
+      #37302A 60%,
+      #2C2416 100%
+    ) !important;
+  }
+
+  [class*="onboarding"]::before {
+    background-image:
+      radial-gradient(circle at 20% 30%, #D4A843 1px, transparent 1px),
+      radial-gradient(circle at 80% 70%, #D4A843 1px, transparent 1px),
+      radial-gradient(circle at 50% 50%, #D4A843 0.5px, transparent 0.5px);
+    background-size: 60px 60px, 80px 80px, 40px 40px;
+    opacity: 0.03;
+  }
+
+  [class*="onboarding"]::after {
+    background: linear-gradient(90deg, transparent, #D4A843, transparent);
+  }
+}
+
+[data-theme="dark"] [class*="onboarding"],
+.theme-dark [class*="onboarding"] {
+  background: linear-gradient(
+    160deg,
+    #1A1612 0%,
+    #2C2416 30%,
+    #37302A 60%,
+    #2C2416 100%
+  ) !important;
+}
+
+/* Login form container — elegant card look */
+[class*="onboarding"] [class*="container"] {
+  position: relative;
+  z-index: 1;
+}
+
+[class*="onboarding"] [class*="form"] {
+  background: rgba(255, 253, 247, 0.85) !important;
+  backdrop-filter: blur(12px);
+  border-radius: 16px !important;
+  padding: 2.5em !important;
+  box-shadow:
+    0 4px 24px rgba(44, 36, 22, 0.08),
+    0 1px 4px rgba(44, 36, 22, 0.04) !important;
+  border: 1px solid rgba(139, 105, 20, 0.1) !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  [class*="onboarding"] [class*="form"] {
+    background: rgba(44, 36, 22, 0.85) !important;
+    box-shadow:
+      0 4px 24px rgba(0, 0, 0, 0.3),
+      0 1px 4px rgba(0, 0, 0, 0.15) !important;
+    border: 1px solid rgba(212, 168, 67, 0.1) !important;
+  }
+}
+
+[data-theme="dark"] [class*="onboarding"] [class*="form"],
+.theme-dark [class*="onboarding"] [class*="form"] {
+  background: rgba(44, 36, 22, 0.85) !important;
+  box-shadow:
+    0 4px 24px rgba(0, 0, 0, 0.3),
+    0 1px 4px rgba(0, 0, 0, 0.15) !important;
+  border: 1px solid rgba(212, 168, 67, 0.1) !important;
+}
+
+/* Login header text — make it grand */
+[class*="onboarding"] [class*="header"] {
+  position: relative;
+  z-index: 1;
+  font-family: 'Playfair Display', Georgia, serif !important;
+  letter-spacing: 0.02em;
+}
+
+/* Kill the background-image: url(ishere.jpg) from the inline JS styles */
+[style*="background-image"] {
+  background-image: none !important;
+}
+
+/* ===== Invite Page ===== */
+[class*="invite"] {
+  background: linear-gradient(
+    160deg,
+    #F5F0E8 0%,
+    #E8DCC4 50%,
+    #D4C8B8 100%
+  ) !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  [class*="invite"] {
+    background: linear-gradient(
+      160deg,
+      #1A1612 0%,
+      #2C2416 50%,
+      #37302A 100%
+    ) !important;
+  }
+}
+
+/* ===== Buttons — Gold accent ===== */
+button[class*="primary"],
+button[class*="accent"],
+a[class*="primary"] {
+  background: linear-gradient(135deg, #8B6914 0%, #A07A1A 100%) !important;
+  color: #FFFDF7 !important;
+  border: none !important;
+  border-radius: 8px !important;
+  font-family: 'Lora', Georgia, serif !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.03em;
+  transition: all 0.2s ease !important;
+}
+
+button[class*="primary"]:hover,
+button[class*="accent"]:hover,
+a[class*="primary"]:hover {
+  background: linear-gradient(135deg, #A07A1A 0%, #B88D20 100%) !important;
+  box-shadow: 0 2px 12px rgba(139, 105, 20, 0.25) !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  button[class*="primary"],
+  button[class*="accent"],
+  a[class*="primary"] {
+    background: linear-gradient(135deg, #D4A843 0%, #B88D20 100%) !important;
+    color: #1A1612 !important;
+  }
+
+  button[class*="primary"]:hover,
+  button[class*="accent"]:hover,
+  a[class*="primary"]:hover {
+    background: linear-gradient(135deg, #E0B84E 0%, #D4A843 100%) !important;
+    box-shadow: 0 2px 12px rgba(212, 168, 67, 0.3) !important;
+  }
+}
+
+/* ===== Scrollbar styling ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb, #CEC5B8);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--md-sys-color-outline, #7D7568);
+}
+
+/* ===== General polish ===== */
+
+/* Subtle border-radius improvements */
+[class*="message"] {
+  border-radius: 8px !important;
+}
+
+/* Input fields — warm styling */
+input, textarea, select {
+  font-family: 'Lora', Georgia, serif !important;
+  border-radius: 8px !important;
+}
+
+/* Links use gold accent */
+a {
+  color: var(--md-sys-color-primary, #8B6914) !important;
+}
+a:hover {
+  color: var(--md-sys-color-tertiary, #7A6542) !important;
+}

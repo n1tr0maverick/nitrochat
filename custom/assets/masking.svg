@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Maskable icon: safe zone is inner 80%, so extra padding -->
+  <rect width="512" height="512" fill="#8B6914"/>
+  <g fill="#FFFDF7">
+    <rect x="152" y="140" width="40" height="232" />
+    <rect x="136" y="140" width="72" height="14" />
+    <rect x="136" y="358" width="72" height="14" />
+    <rect x="320" y="140" width="40" height="232" />
+    <rect x="304" y="140" width="72" height="14" />
+    <rect x="304" y="358" width="72" height="14" />
+    <polygon points="152,154 192,154 360,358 320,358" />
+  </g>
+</svg>
